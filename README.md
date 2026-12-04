@@ -38,8 +38,61 @@ Your code file, e.g., contact_book.py.
 Example interaction logs: copy and paste the console output from a test run of your program demonstrating:
 Adding at least two contacts (including one duplicate attempt to show how it’s handled).
 Viewing contacts.
+
 Searching for a contact (one successful search and one unsuccessful search).
 Deleting a contact.
 Exiting the program.
 A brief write-up (can be comments in the code or a separate document) explaining how you structured your program (what functions you used, how data flows, any challenges faced and how you solved them).
 Make sure to double-check that your project runs without errors and your quiz answers are clearly indicated. Good luck, and congratulations on completing Python Essentials 1!
+
+Output results:
+Contact Book Menu:
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 1
+Enter contact name: Billy 
+Enter phone number (digits only, 7-15 digits): 9106399139
+Contact 'Billy' added successfully!
+
+Contact Book Menu:
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 2
+
+--- All Contacts ---
+Name: Billy | Phone: 9106399139
+--------------------
+
+Contact Book Menu:
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 3
+Enter name (or part of a name) to search: Billy
+
+--- Search Results ---
+Name: Billy | Phone: 9106399139
+----------------------
+
+Contact Book Menu:
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
+4. Delete Contact
+5. Exit
+Enter your choice (1-5): 4
+Enter the name of the contact to delete: Billly
+Contact 'Billly' not found.
+
+Contact Book Menu:
+1. Add New Contact
+2. View All Contacts
+3. Search Contact
